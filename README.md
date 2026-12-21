@@ -80,11 +80,11 @@
 </picture>
 </a>
 &nbsp;
-<a href="https://github.com/Quocdeptraidev/Quocdeptraidev">
+<a href="https://github.com/Quocdeptraidev/LoRuouCauHai">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-3-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-3-light.svg" />
-  <img alt="Cozy Da Lat GitHub Profile — Automated animated SVG GitHub profile generator synced daily with GitHub GraphQL API &amp; Actions." src="./profile/cards/project-3-light.svg" width="49%" />
+  <img alt="LoRuouCauHai — Public GitHub repository crafted with clean code." src="./profile/cards/project-3-light.svg" width="49%" />
 </picture>
 </a>
 </p>

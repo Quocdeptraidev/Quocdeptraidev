@@ -24,7 +24,7 @@
     <rect x="1" y="1" width="628" height="190" rx="18" fill="#1b242e" stroke="#314050" stroke-width="2"/>
     <rect class="accent-bar" x="28" y="14" width="64" height="5" rx="2.5" fill="#8ca87a"/>
     <text x="28" y="50" font-family="'Nunito', 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif" font-size="21" font-weight="800" fill="#f4ecda">3D Cozy Portfolio · Da Lat</text>
-    <text x="602" y="44" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="12" fill="#8899aa">OPEN ↗</text>
+    <text x="602" y="44" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="13" font-weight="700" fill="#ffcf86">★ 1</text>
     <text x="28" y="84" font-family="'Nunito', 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif" font-size="15" font-weight="500" fill="#b6c4d1">100% procedural 3D interactive developer portfolio with</text>
     <text x="28" y="106" font-family="'Nunito', 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif" font-size="15" font-weight="500" fill="#b6c4d1">Day/Night lighting &amp; Lighthouse 100 A11y/SEO.</text>
     
