@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="290" viewBox="0 0 1280 290" role="img" aria-label="Studio Journal — About Nguyen Viet Quoc">
+  <title>Studio Journal — About Nguyen Viet Quoc</title>
+  <style>
+    * { box-sizing: border-box; }
+    
+    .trail-line {
+      stroke-dasharray: 220;
+      stroke-dashoffset: 0;
+      animation: drawTrail 13s ease-in-out infinite;
+    }
+    @keyframes drawTrail {
+      0%, 75%, 100% { stroke-dashoffset: 0; }
+      84% { stroke-dashoffset: 220; }
+      95% { stroke-dashoffset: 0; }
+    }
+    .entry-row { animation: rowReveal 13s ease-in-out infinite; }
+    @keyframes rowReveal {
+      0%, 75%, 100% { opacity: 1; transform: translateX(0); }
+      83% { opacity: 0.2; transform: translateX(-8px); }
+      94% { opacity: 1; transform: translateX(0); }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  </style>
+  
+    <rect x="1" y="1" width="1278" height="288" rx="20" fill="#fbf6e9" stroke="#dfd2b8" stroke-width="2"/>
+    <!-- Bookmark Ribbon -->
+    <path d="M 1204 1 L 1236 1 L 1236 38 L 1220 28 L 1204 38 Z" fill="#a95a33" fill-opacity="0.88"/>
+    <text x="36" y="44" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="14" font-weight="700" letter-spacing="1.1" fill="#4f6642">STUDIO JOURNAL · FIELD NOTES</text>
+    <line x1="36" y1="60" x2="1184" y2="60" stroke="#dfd2b8" stroke-width="1.2"/>
+    <line class="trail-line" x1="48" y1="94" x2="48" y2="232" stroke="#4f6642" stroke-opacity="0.45" stroke-width="2.5" stroke-dasharray="5 5"/>
+    
+        <g class="entry-row" style="animation-delay:0.00s">
+          
+          <circle cx="48" cy="94" r="6.5" fill="#4f6642" stroke="#fbf6e9" stroke-width="2.5"/>
+          <rect x="74" y="81" width="66" height="24" rx="12" fill="#f2e8d2" stroke="#4f6642" stroke-opacity="0.55" stroke-width="1.2"/>
+          <text x="107" y="97" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="700" fill="#4f6642">NOW</text>
+          <text x="158" y="99" font-family="'Nunito', 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif" font-size="17" font-weight="600" fill="#3f4b37">Building scalable Enterprise CRM &amp; Admin Dashboards (40+ modules) at Mebisoft</text>
+          <text x="1240" y="98" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="13" fill="#7e8972">Present</text>
+        </g>
+      
+        <g class="entry-row" style="animation-delay:0.14s">
+          <line x1="68" y1="117" x2="1244" y2="117" stroke="#dfd2b8" stroke-opacity="0.55" stroke-width="1" stroke-dasharray="3 5"/>
+          <circle cx="48" cy="140" r="6.5" fill="#a95a33" stroke="#fbf6e9" stroke-width="2.5"/>
+          <rect x="74" y="127" width="66" height="24" rx="12" fill="#f2e8d2" stroke="#a95a33" stroke-opacity="0.55" stroke-width="1.2"/>
+          <text x="107" y="143" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="700" fill="#a95a33">SHIP</text>
+          <text x="158" y="145" font-family="'Nunito', 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif" font-size="17" font-weight="600" fill="#3f4b37">Launched 3D Cozy Portfolio (0 KB models · Lighthouse 100 A11y &amp; SEO)</text>
+          <text x="1240" y="144" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="13" fill="#7e8972">2026</text>
+        </g>
+      
+        <g class="entry-row" style="animation-delay:0.28s">
+          <line x1="68" y1="163" x2="1244" y2="163" stroke="#dfd2b8" stroke-opacity="0.55" stroke-width="1" stroke-dasharray="3 5"/>
+          <circle cx="48" cy="186" r="6.5" fill="#9c6d27" stroke="#fbf6e9" stroke-width="2.5"/>
+          <rect x="74" y="173" width="66" height="24" rx="12" fill="#f2e8d2" stroke="#9c6d27" stroke-opacity="0.55" stroke-width="1.2"/>
+          <text x="107" y="189" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="700" fill="#9c6d27">CRAFT</text>
+          <text x="158" y="191" font-family="'Nunito', 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif" font-size="17" font-weight="600" fill="#3f4b37">Exploring GraphQL, WebGL/R3F animations &amp; high-density data UI architecture</text>
+          <text x="1240" y="190" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="13" fill="#7e8972">Ongoing</text>
+        </g>
+      
+        <g class="entry-row" style="animation-delay:0.42s">
+          <line x1="68" y1="209" x2="1244" y2="209" stroke="#dfd2b8" stroke-opacity="0.55" stroke-width="1" stroke-dasharray="3 5"/>
+          <circle cx="48" cy="232" r="6.5" fill="#6f9bc4" stroke="#fbf6e9" stroke-width="2.5"/>
+          <rect x="74" y="219" width="66" height="24" rx="12" fill="#f2e8d2" stroke="#6f9bc4" stroke-opacity="0.55" stroke-width="1.2"/>
+          <text x="107" y="235" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="700" fill="#6f9bc4">CERT</text>
+          <text x="158" y="237" font-family="'Nunito', 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif" font-size="17" font-weight="600" fill="#3f4b37">AWS Well-Architected Proficient · First Cloud Journey Trainee</text>
+          <text x="1240" y="236" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="13" fill="#7e8972">2025</text>
+        </g>
+      
+  
+</svg>

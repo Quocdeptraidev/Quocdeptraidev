@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="370" viewBox="0 0 1280 370" role="img" aria-label="NGUYEN VIET QUOC — Cozy Da Lat Studio Header">
+  <title>NGUYEN VIET QUOC — Cozy Da Lat Studio Header</title>
+  <style>
+    * { box-sizing: border-box; }
+    
+    .ht-dot {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: dotRipple 12s ease-in-out infinite;
+    }
+    @keyframes dotRipple {
+      0%, 72%, 100% { transform: scale(1); opacity: 1; }
+      82% { transform: scale(0.18); opacity: 0.15; }
+      92% { transform: scale(1.1); opacity: 1; }
+    }
+    .pulse-dot { animation: pulse 2.6s ease-in-out infinite; }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .underline-draw {
+      stroke-dasharray: 290;
+      stroke-dashoffset: 0;
+      animation: drawLine 12s ease-in-out infinite;
+    }
+    @keyframes drawLine {
+      0%, 74%, 100% { stroke-dashoffset: 0; }
+      82% { stroke-dashoffset: 290; }
+      94% { stroke-dashoffset: 0; }
+    }
+    .fade-up { animation: gentlePulse 12s ease-in-out infinite; }
+    @keyframes gentlePulse {
+      0%, 76%, 100% { opacity: 1; }
+      84% { opacity: 0.45; }
+      95% { opacity: 1; }
+    }
+    .ff { animation: floatFirefly 6.5s ease-in-out infinite; }
+    .ff2 { animation-delay: 1.7s; animation-duration: 7.8s; }
+    .ff3 { animation-delay: 3.1s; animation-duration: 5.9s; }
+    @keyframes floatFirefly {
+      0%, 100% { transform: translate(0, 0); opacity: 0.85; }
+      50% { transform: translate(6px, -10px); opacity: 0.25; }
+    }
+    .cloud-drift { animation: cloud 11s ease-in-out infinite; }
+    .cloud-drift2 { animation: cloud 14s ease-in-out infinite reverse; }
+    @keyframes cloud {
+      0%, 100% { transform: translateX(0); }
+      50% { transform: translateX(10px); }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  </style>
+  
+    <defs>
+      <clipPath id="header-clip">
+        <rect x="0" y="0" width="1280" height="370" rx="22"/>
+      </clipPath>
+    </defs>
+    <g clip-path="url(#header-clip)">
+      <rect x="1" y="1" width="1278" height="368" rx="22" fill="#1b242e" stroke="#314050" stroke-width="2"/>
+      <!-- Soft Da Lat mountain and pine silhouette backdrop on the right -->
+      <path d="M 780 370 Q 930 278 1065 312 T 1280 274 L 1280 370 Z" fill="#8ca87a" fill-opacity="0.13"/>
+      <path d="M 920 370 Q 1085 304 1280 324 L 1280 370 Z" fill="#8ca87a" fill-opacity="0.2"/>
+      <g fill="#8ca87a" fill-opacity="0.26">
+        <polygon points="1165,248 1142,326 1188,326"/>
+        <polygon points="1165,224 1147,286 1183,286"/>
+        <polygon points="1218,266 1198,334 1238,334"/>
+        <polygon points="1218,246 1203,298 1233,298"/>
+      </g>
+      
+        <circle class="ff ff1" cx="1120" cy="84" r="3" fill="#ffcf86"/>
+        <circle class="ff ff2" cx="1186" cy="138" r="2.2" fill="#ffcf86"/>
+        <circle class="ff ff3" cx="1042" cy="122" r="2.4" fill="#e69d73"/>
+        <circle class="ff ff1" cx="1218" cy="212" r="2.6" fill="#8ca87a"/>
+      
+
+      
+    <defs>
+      <clipPath id="win-clip-dark">
+        <rect x="46" y="46" width="278" height="278" rx="14"/>
+      </clipPath>
+      <linearGradient id="win-sky-dark" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#131b26"/>
+        <stop offset="100%" stop-color="#243546"/>
+      </linearGradient>
+    </defs>
+    <g>
+      <rect x="34" y="34" width="302" height="302" rx="22" fill="#3e2f23" stroke="#584333" stroke-width="2.5"/>
+      <g clip-path="url(#win-clip-dark)">
+        <rect x="46" y="46" width="278" height="278" fill="url(#win-sky-dark)"/>
+        <circle cx="262" cy="104" r="42" fill="rgba(255, 207, 134, 0.28)"/>
+        <circle cx="262" cy="104" r="22" fill="#ffdf9e"/>
+        <circle cx="271" cy="98" r="18" fill="#131b26"/>
+        
+        <circle class="ff ff1" cx="104" cy="221" r="2.6" fill="#ffcf86"/>
+        <circle class="ff ff2" cx="211" cy="194" r="2.2" fill="#ffcf86"/>
+        <circle class="ff ff3" cx="261" cy="244" r="2.8" fill="#e69d73"/>
+        <circle class="ff ff2" cx="158" cy="264" r="2.0" fill="#ffcf86"/>
+      
+        <path d="M 46 242 Q 140.52 190 229.48000000000002 230 T 324 214 L 324 324 L 46 324 Z" fill="#2d4136"/>
+        <path d="M 46 274 Q 162.76 236 324 266 L 324 324 L 46 324 Z" fill="#1d2d25"/>
+        <!-- Stylized Da Lat Pine Silhouettes -->
+        <g fill="#1d2d25" opacity="0.95">
+          <polygon points="94,206 70,279 118,279"/>
+          <polygon points="94,186 76,242 112,242"/>
+          <polygon points="272,212 248,284 296,284"/>
+          <polygon points="272,192 254,246 290,246"/>
+        </g>
+        <!-- Wooden Window Mullions -->
+        <line x1="185" y1="46" x2="185" y2="324" stroke="#3e2f23" stroke-width="5" stroke-opacity="0.55"/>
+        <line x1="46" y1="201.68" x2="324" y2="201.68" stroke="#3e2f23" stroke-width="5" stroke-opacity="0.55"/>
+        <!-- Subtle Hint Pill -->
+        <rect x="74" y="290" width="222" height="24" rx="12" fill="#1b242e" fill-opacity="0.88"/>
+        <text x="185" y="306" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="10.5" font-weight="600" fill="#b6c4d1">Add profile/avatar.jpg</text>
+      </g>
+    </g>
+  
+
+      <!-- Studio Location Pill -->
+      <rect x="376" y="48" width="384" height="32" rx="16" fill="#25313e" stroke="#364758" stroke-width="1"/>
+      <circle class="pulse-dot" cx="396" cy="64" r="5" fill="#8ca87a"/>
+      <text x="411" y="68.5" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="12.5" font-weight="700" letter-spacing="0.9" fill="#b6c4d1">COZY DA LAT STUDIO · HO CHI MINH CITY, VN</text>
+
+      <!-- Display Name and Hand-drawn Accent Underline -->
+      <text x="374" y="150" font-family="'Nunito', 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif" font-size="56" font-weight="900" letter-spacing="1.2" fill="#f4ecda">NGUYEN VIET QUOC</text>
+      <path class="underline-draw" d="M 378 168 Q 515 162 664 169" fill="none" stroke="#e69d73" stroke-width="4.5" stroke-linecap="round"/>
+
+      <!-- Role and Craft Description -->
+      <text x="376" y="212" font-family="'Nunito', 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" fill="#8ca87a">Frontend Engineer · React · Next.js · TypeScript · 3D Web</text>
+      <text x="376" y="244" font-family="'Nunito', 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif" font-size="16" font-weight="500" fill="#b6c4d1">Crafting modular enterprise dashboards, smooth UI state &amp; cozy interactive 3D web experiences.</text>
+
+      
+        <g class="fade-up" style="animation-delay:0.45s">
+          <rect x="376" y="274" width="227.2" height="34" rx="17" fill="#25313e" stroke="#364758" stroke-width="1.2"/>
+          <circle cx="394" cy="291" r="4.5" fill="#8ca87a"/>
+          <text x="407" y="295.5" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="13" font-weight="600" fill="#f4ecda">40+ Enterprise Modules</text>
+        </g>
+      
+        <g class="fade-up" style="animation-delay:0.57s">
+          <rect x="615.2" y="274" width="210" height="34" rx="17" fill="#25313e" stroke="#364758" stroke-width="1.2"/>
+          <circle cx="633.2" cy="291" r="4.5" fill="#ffcf86"/>
+          <text x="646.2" y="295.5" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="13" font-weight="600" fill="#f4ecda">AWS Well-Architected</text>
+        </g>
+      
+        <g class="fade-up" style="animation-delay:0.69s">
+          <rect x="837.2" y="274" width="132.6" height="34" rx="17" fill="#25313e" stroke="#364758" stroke-width="1.2"/>
+          <circle cx="855.2" cy="291" r="4.5" fill="#e69d73"/>
+          <text x="868.2" y="295.5" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="13" font-weight="600" fill="#f4ecda">Open Source</text>
+        </g>
+      
+
+      <!-- Subtle corner signature -->
+      <text x="1244" y="58" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="12" fill="#8899aa">@Quocdeptraidev</text>
+    </g>
+  
+</svg>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="304" height="78" viewBox="0 0 304 78" role="img" aria-label="3D Portfolio — Live Studio">
+  <title>3D Portfolio — Live Studio</title>
+  <style>
+    * { box-sizing: border-box; }
+    
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  </style>
+  
+    <rect x="1" y="1" width="302" height="76" rx="16" fill="#fbf6e9" stroke="#dfd2b8" stroke-width="2"/>
+    <rect x="14" y="15" width="48" height="48" rx="13" fill="#f2e8d2" stroke="#4f6642" stroke-opacity="0.45" stroke-width="1.2"/>
+    <g transform="translate(26, 27) scale(1.0000)"><path d="m12 1.608 12 20.784H0Z" fill="#4f6642"/></g>
+    <text x="76" y="37" font-family="'Nunito', 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif" font-size="17" font-weight="800" fill="#3f4b37">3D Portfolio</text>
+    <text x="76" y="56" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="12" fill="#7e8972">Live Studio</text>
+    <text x="284" y="44" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="15" font-weight="700" fill="#4f6642">↗</text>
+  
+</svg>

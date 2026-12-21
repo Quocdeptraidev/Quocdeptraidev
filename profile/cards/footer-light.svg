@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="104" viewBox="0 0 1280 104" role="img" aria-label="Tea Corner Footer">
+  <title>Tea Corner Footer</title>
+  <style>
+    * { box-sizing: border-box; }
+    
+    .steam {
+      fill: none;
+      stroke: #a95a33;
+      stroke-width: 2.2;
+      stroke-linecap: round;
+      animation: riseSteam 3.6s ease-in-out infinite;
+    }
+    .steam2 { animation-delay: 1.1s; stroke: #9c6d27; }
+    .steam3 { animation-delay: 2.2s; stroke: #4f6642; }
+    @keyframes riseSteam {
+      0% { transform: translateY(4px); opacity: 0; }
+      40% { opacity: 0.85; }
+      100% { transform: translateY(-9px); opacity: 0; }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  </style>
+  
+    <rect x="1" y="1" width="1278" height="102" rx="20" fill="#fbf6e9" stroke="#dfd2b8" stroke-width="2"/>
+    <!-- Animated Warm Tea Cup -->
+    <g transform="translate(36, 20)">
+      <path class="steam" d="M 14 22 Q 10 15 14 9"/>
+      <path class="steam steam2" d="M 24 20 Q 28 13 24 7"/>
+      <path class="steam steam3" d="M 34 22 Q 30 15 34 9"/>
+      <path d="M 6 30 H 42 V 45 A 14 14 0 0 1 28 59 H 20 A 14 14 0 0 1 6 45 Z" fill="#f2e8d2" stroke="#4f6642" stroke-width="2.4"/>
+      <path d="M 42 35 H 47 A 6 6 0 0 1 47 47 H 42" fill="none" stroke="#4f6642" stroke-width="2.4"/>
+      <line x1="4" y1="63" x2="46" y2="63" stroke="#a95a33" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+    <text x="114" y="48" font-family="'Nunito', 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif" font-size="17" font-weight="800" fill="#3f4b37">Thanks for stopping by the studio.</text>
+    <text x="114" y="72" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="13" fill="#5c6852">Brewed with warm tea, pine breeze &amp; clean TypeScript · Synced daily via GitHub GraphQL</text>
+    <rect x="1090" y="34" width="154" height="36" rx="18" fill="#f2e8d2" stroke="#e2d4b7" stroke-width="1.2"/>
+    <text x="1167" y="56.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="12.5" font-weight="700" fill="#4f6642">DA LAT · VI / EN</text>
+  
+</svg>

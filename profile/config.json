@@ -1,0 +1,126 @@
+{
+  "username": "Quocdeptraidev",
+  "displayName": "NGUYEN VIET QUOC",
+  "studioBadge": "COZY DA LAT STUDIO · HO CHI MINH CITY, VN",
+  "role": "Frontend Engineer · React · Next.js · TypeScript · 3D Web",
+  "highlights": [
+    "40+ Enterprise Modules",
+    "AWS Well-Architected",
+    "Open Source"
+  ],
+  "avatar": {
+    "path": "profile/avatar.jpg",
+    "gridSize": 36,
+    "cropTopBias": 0.25,
+    "contrast": 1.22
+  },
+  "journal": [
+    {
+      "tag": "NOW",
+      "accent": "pine",
+      "text": "Building scalable Enterprise CRM & Admin Dashboards (40+ modules) at Mebisoft",
+      "meta": "Present"
+    },
+    {
+      "tag": "SHIP",
+      "accent": "terracotta",
+      "text": "Launched 3D Cozy Portfolio (0 KB models · Lighthouse 100 A11y & SEO)",
+      "meta": "2026"
+    },
+    {
+      "tag": "CRAFT",
+      "accent": "sun",
+      "text": "Exploring GraphQL, WebGL/R3F animations & high-density data UI architecture",
+      "meta": "Ongoing"
+    },
+    {
+      "tag": "CERT",
+      "accent": "hydrangea",
+      "text": "AWS Well-Architected Proficient · First Cloud Journey Trainee",
+      "meta": "2025"
+    }
+  ],
+  "stack": [
+    { "name": "React", "slug": "react", "pin": "hydrangea" },
+    { "name": "Next.js", "slug": "nextdotjs", "pin": "pine" },
+    { "name": "TypeScript", "slug": "typescript", "pin": "hydrangea" },
+    { "name": "Tailwind v4", "slug": "tailwindcss", "pin": "hydrangea" },
+    { "name": "Three.js", "slug": "threedotjs", "pin": "pine" },
+    { "name": "Vite", "slug": "vite", "pin": "lavender" },
+    { "name": "TanStack", "slug": "reactquery", "pin": "terracotta" },
+    { "name": "Redux", "slug": "redux", "pin": "lavender" },
+    { "name": "Ant Design", "slug": "antdesign", "pin": "hydrangea" },
+    { "name": "NestJS", "slug": "nestjs", "pin": "terracotta" },
+    { "name": "PostgreSQL", "slug": "postgresql", "pin": "hydrangea" },
+    { "name": "Prisma", "slug": "prisma", "pin": "pine" },
+    { "name": "Node.js", "slug": "nodedotjs", "pin": "pine" },
+    { "name": "Figma", "slug": "figma", "pin": "terracotta" },
+    { "name": "Git", "slug": "git", "pin": "terracotta" },
+    { "name": "Zustand", "slug": "zustand", "pin": "sun" }
+  ],
+  "featuredProjects": [
+    {
+      "repo": "portfolio-3d",
+      "name": "3D Cozy Portfolio · Da Lat",
+      "url": "https://github.com/Quocdeptraidev/portfolio-3d",
+      "description": "100% procedural 3D interactive developer portfolio with Day/Night lighting & Lighthouse 100 A11y/SEO.",
+      "language": "TypeScript",
+      "tags": ["React 19", "Three.js", "Tailwind v4"]
+    },
+    {
+      "repo": "support-home-bot",
+      "name": "May Homestay Support Bot",
+      "url": "https://github.com/Quocdeptraidev/support-home-bot",
+      "description": "Clean Architecture Messenger AI support backend with FastAPI, async PostgreSQL, Redis & Telegram handoff.",
+      "language": "Python",
+      "tags": ["FastAPI", "PostgreSQL", "OpenAI"]
+    },
+    {
+      "repo": "quocdeptraidev.github.io",
+      "name": "AWS Multi-VPC Workshop",
+      "url": "https://quocdeptraidev.github.io/",
+      "description": "Bilingual EN/VI hub-and-spoke multi-VPC capstone workshop with Transit Gateway, NAT & CloudWatch.",
+      "language": "HTML",
+      "tags": ["AWS VPC", "Transit Gateway", "Hugo"]
+    }
+  ],
+  "fallbackFourthProject": {
+    "repo": "Quocdeptraidev",
+    "name": "Cozy Da Lat GitHub Profile",
+    "url": "https://github.com/Quocdeptraidev/Quocdeptraidev",
+    "description": "Automated animated SVG GitHub profile generator synced daily with GitHub GraphQL API & Actions.",
+    "language": "JavaScript",
+    "tags": ["SVG Motion", "GraphQL", "Actions"]
+  },
+  "links": [
+    {
+      "label": "3D Portfolio",
+      "sub": "Live Studio",
+      "url": "https://nguyenvietquocportfolio-zeta.vercel.app/",
+      "slug": "vercel",
+      "accent": "pine"
+    },
+    {
+      "label": "GitHub",
+      "sub": "@Quocdeptraidev",
+      "url": "https://github.com/Quocdeptraidev",
+      "slug": "github",
+      "accent": "terracotta"
+    },
+    {
+      "label": "LinkedIn",
+      "sub": "/in/nvquoc03",
+      "url": "https://www.linkedin.com/in/nvquoc03",
+      "slug": "linkedin",
+      "accent": "hydrangea"
+    },
+    {
+      "label": "Email",
+      "sub": "Say hello",
+      "url": "mailto:nguyenvietq306@gmail.com",
+      "slug": "gmail",
+      "accent": "sun"
+    }
+  ],
+  "footerNote": "Brewed with warm tea, pine breeze & clean TypeScript · Synced daily via GitHub GraphQL"
+}

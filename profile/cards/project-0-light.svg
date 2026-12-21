@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="192" viewBox="0 0 630 192" role="img" aria-label="Project: 3D Cozy Portfolio · Da Lat">
+  <title>Project: 3D Cozy Portfolio · Da Lat</title>
+  <style>
+    * { box-sizing: border-box; }
+    
+    .accent-bar { animation: shimmerBar 11s ease-in-out infinite; animation-delay: 0.00s; }
+    @keyframes shimmerBar {
+      0%, 75%, 100% { opacity: 1; }
+      85% { opacity: 0.45; }
+      95% { opacity: 1; }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  </style>
+  
+    <rect x="1" y="1" width="628" height="190" rx="18" fill="#fbf6e9" stroke="#dfd2b8" stroke-width="2"/>
+    <rect class="accent-bar" x="28" y="14" width="64" height="5" rx="2.5" fill="#4f6642"/>
+    <text x="28" y="50" font-family="'Nunito', 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif" font-size="21" font-weight="800" fill="#3f4b37">3D Cozy Portfolio · Da Lat</text>
+    <text x="602" y="44" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="12" fill="#7e8972">OPEN ↗</text>
+    <text x="28" y="84" font-family="'Nunito', 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif" font-size="15" font-weight="500" fill="#5c6852">100% procedural 3D interactive developer portfolio with</text>
+    <text x="28" y="106" font-family="'Nunito', 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif" font-size="15" font-weight="500" fill="#5c6852">Day/Night lighting &amp; Lighthouse 100 A11y/SEO.</text>
+    
+        <rect x="28" y="138" width="84.4" height="26" rx="13" fill="#f2e8d2" stroke="#e2d4b7" stroke-width="1"/>
+        <text x="70.2" y="155" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="600" fill="#5c6852">React 19</text>
+      
+        <rect x="120.4" y="138" width="84.4" height="26" rx="13" fill="#f2e8d2" stroke="#e2d4b7" stroke-width="1"/>
+        <text x="162.60000000000002" y="155" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="600" fill="#5c6852">Three.js</text>
+      
+        <rect x="212.8" y="138" width="107.8" height="26" rx="13" fill="#f2e8d2" stroke="#e2d4b7" stroke-width="1"/>
+        <text x="266.7" y="155" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="600" fill="#5c6852">Tailwind v4</text>
+      
+    <circle cx="512" cy="151" r="5" fill="#3178c6"/>
+    <text x="523" y="155" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="12.5" font-weight="600" fill="#5c6852">TypeScript</text>
+  
+</svg>

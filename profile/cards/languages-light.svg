@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="296" viewBox="0 0 630 296" role="img" aria-label="Craft Palette — Top Languages">
+  <title>Craft Palette — Top Languages</title>
+  <style>
+    * { box-sizing: border-box; }
+    
+    .lang-bar {
+      transform-box: fill-box;
+      transform-origin: left center;
+      animation: slideBar 12s ease-in-out infinite;
+    }
+    @keyframes slideBar {
+      0%, 74%, 100% { transform: scaleX(1); }
+      83% { transform: scaleX(0.05); }
+      95% { transform: scaleX(1); }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  </style>
+  
+    <rect x="1" y="1" width="628" height="294" rx="20" fill="#fbf6e9" stroke="#dfd2b8" stroke-width="2"/>
+    <text x="30" y="42" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="14" font-weight="700" letter-spacing="0.9" fill="#a95a33">CRAFT PALETTE · LANGUAGES</text>
+    
+    <g>
+      <rect x="518" y="24" width="84" height="22" rx="11" fill="#f2e8d2" stroke="#a95a33" stroke-opacity="0.5" stroke-width="1"/>
+      <text x="560" y="38.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="10" font-weight="600" fill="#a95a33">Sample data</text>
+    </g>
+  
+    <line x1="30" y1="56" x2="600" y2="56" stroke="#dfd2b8" stroke-width="1.2"/>
+    <rect x="30" y="74" width="570" height="18" rx="9" fill="#e7dcbf"/>
+    <g class="lang-bar"><rect x="30.0" y="74" width="294.4" height="18" rx="4" fill="#3178c6"/><rect x="326.4" y="74" width="100.6" height="18" rx="4" fill="#d9b53b"/><rect x="429.0" y="74" width="72.1" height="18" rx="4" fill="#4b8bbe"/><rect x="503.1" y="74" width="49.3" height="18" rx="4" fill="#6f9bc4"/><rect x="554.4" y="74" width="26.5" height="18" rx="4" fill="#d96b43"/><rect x="582.9" y="74" width="15.1" height="18" rx="4" fill="#8f998a"/></g>
+    
+        <g>
+          <circle cx="38" cy="118" r="5.5" fill="#3178c6"/>
+          <text x="54" y="122" font-family="'Nunito', 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#3f4b37">TypeScript</text>
+          <rect x="180" y="112" width="355" height="10" rx="5" fill="#e7dcbf"/>
+          <rect class="lang-bar" x="180" y="112" width="184.6" height="10" rx="5" fill="#3178c6" style="animation-delay:0.00s"/>
+          <text x="600" y="122" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="13.5" font-weight="700" fill="#5c6852">52%</text>
+        </g>
+      
+        <g>
+          <circle cx="38" cy="145" r="5.5" fill="#d9b53b"/>
+          <text x="54" y="149" font-family="'Nunito', 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#3f4b37">JavaScript</text>
+          <rect x="180" y="139" width="355" height="10" rx="5" fill="#e7dcbf"/>
+          <rect class="lang-bar" x="180" y="139" width="63.9" height="10" rx="5" fill="#d9b53b" style="animation-delay:0.10s"/>
+          <text x="600" y="149" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="13.5" font-weight="700" fill="#5c6852">18%</text>
+        </g>
+      
+        <g>
+          <circle cx="38" cy="172" r="5.5" fill="#4b8bbe"/>
+          <text x="54" y="176" font-family="'Nunito', 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#3f4b37">Python</text>
+          <rect x="180" y="166" width="355" height="10" rx="5" fill="#e7dcbf"/>
+          <rect class="lang-bar" x="180" y="166" width="46.1" height="10" rx="5" fill="#4b8bbe" style="animation-delay:0.20s"/>
+          <text x="600" y="176" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="13.5" font-weight="700" fill="#5c6852">13%</text>
+        </g>
+      
+        <g>
+          <circle cx="38" cy="199" r="5.5" fill="#6f9bc4"/>
+          <text x="54" y="203" font-family="'Nunito', 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#3f4b37">CSS</text>
+          <rect x="180" y="193" width="355" height="10" rx="5" fill="#e7dcbf"/>
+          <rect class="lang-bar" x="180" y="193" width="31.9" height="10" rx="5" fill="#6f9bc4" style="animation-delay:0.30s"/>
+          <text x="600" y="203" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="13.5" font-weight="700" fill="#5c6852">9%</text>
+        </g>
+      
+        <g>
+          <circle cx="38" cy="226" r="5.5" fill="#d96b43"/>
+          <text x="54" y="230" font-family="'Nunito', 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#3f4b37">HTML</text>
+          <rect x="180" y="220" width="355" height="10" rx="5" fill="#e7dcbf"/>
+          <rect class="lang-bar" x="180" y="220" width="17.8" height="10" rx="5" fill="#d96b43" style="animation-delay:0.40s"/>
+          <text x="600" y="230" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="13.5" font-weight="700" fill="#5c6852">5%</text>
+        </g>
+      
+        <g>
+          <circle cx="38" cy="253" r="5.5" fill="#8f998a"/>
+          <text x="54" y="257" font-family="'Nunito', 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#3f4b37">Other</text>
+          <rect x="180" y="247" width="355" height="10" rx="5" fill="#e7dcbf"/>
+          <rect class="lang-bar" x="180" y="247" width="10.7" height="10" rx="5" fill="#8f998a" style="animation-delay:0.50s"/>
+          <text x="600" y="257" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="13.5" font-weight="700" fill="#5c6852">3%</text>
+        </g>
+      
+  
+</svg>

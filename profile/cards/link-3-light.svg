@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="304" height="78" viewBox="0 0 304 78" role="img" aria-label="Email — Say hello">
+  <title>Email — Say hello</title>
+  <style>
+    * { box-sizing: border-box; }
+    
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  </style>
+  
+    <rect x="1" y="1" width="302" height="76" rx="16" fill="#fbf6e9" stroke="#dfd2b8" stroke-width="2"/>
+    <rect x="14" y="15" width="48" height="48" rx="13" fill="#f2e8d2" stroke="#9c6d27" stroke-opacity="0.45" stroke-width="1.2"/>
+    <g transform="translate(26, 27) scale(1.0000)"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z" fill="#9c6d27"/></g>
+    <text x="76" y="37" font-family="'Nunito', 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif" font-size="17" font-weight="800" fill="#3f4b37">Email</text>
+    <text x="76" y="56" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="12" fill="#7e8972">Say hello</text>
+    <text x="284" y="44" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="15" font-weight="700" fill="#9c6d27">↗</text>
+  
+</svg>
