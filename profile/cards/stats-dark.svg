@@ -66,7 +66,7 @@
           <!-- subtle track outline -->
           <rect x="512" y="83" width="72" height="165" rx="8" fill="#2a3745" fill-opacity="0.35"/>
           <rect class="stat-block" x="512" y="233" width="72" height="11" rx="4.5" fill="#e69d73" fill-opacity="0.48" style="animation-delay:0.48s"/><rect class="stat-block" x="512" y="218" width="72" height="11" rx="4.5" fill="#e69d73" fill-opacity="0.57" style="animation-delay:0.53s"/><rect class="stat-block" x="512" y="203" width="72" height="11" rx="4.5" fill="#e69d73" fill-opacity="0.65" style="animation-delay:0.57s"/><rect class="stat-block" x="512" y="188" width="72" height="11" rx="4.5" fill="#e69d73" fill-opacity="0.74" style="animation-delay:0.61s"/><rect class="stat-block" x="512" y="173" width="72" height="11" rx="4.5" fill="#e69d73" fill-opacity="0.83" style="animation-delay:0.66s"/><rect class="stat-block" x="512" y="158" width="72" height="11" rx="4.5" fill="#e69d73" fill-opacity="0.91" style="animation-delay:0.70s"/><rect class="stat-block" x="512" y="143" width="72" height="11" rx="4.5" fill="#e69d73" fill-opacity="1.00" style="animation-delay:0.75s"/>
-          <text x="548" y="133" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="16" font-weight="800" fill="#f4ecda">8</text>
+          <text x="548" y="133" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="16" font-weight="800" fill="#f4ecda">7</text>
           <text x="548" y="272" text-anchor="middle" font-family="'Nunito', 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#b6c4d1">Repos</text>
         </g>
       
