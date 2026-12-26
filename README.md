@@ -80,11 +80,11 @@
 </picture>
 </a>
 &nbsp;
-<a href="https://github.com/Quocdeptraidev/learning-recommendation-system">
+<a href="https://github.com/Quocdeptraidev/seat-18a-portfolio">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-3-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-3-light.svg" />
-  <img alt="learning-recommendation-system — Public GitHub repository crafted with clean code." src="./profile/cards/project-3-light.svg" width="49%" />
+  <img alt="seat-18a-portfolio — Public GitHub repository crafted with clean code." src="./profile/cards/project-3-light.svg" width="49%" />
 </picture>
 </a>
 </p>

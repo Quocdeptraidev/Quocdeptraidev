@@ -30,14 +30,14 @@
     
     <line x1="30" y1="56" x2="600" y2="56" stroke="#dfd2b8" stroke-width="1.2"/>
     <rect x="30" y="74" width="570" height="18" rx="9" fill="#e7dcbf"/>
-    <g class="lang-bar"><rect x="30.0" y="74" width="522.4" height="18" rx="4" fill="#d96b43"/><rect x="554.4" y="74" width="15.1" height="18" rx="4" fill="#d9b53b"/><rect x="571.5" y="74" width="9.4" height="18" rx="4" fill="#3178c6"/><rect x="582.9" y="74" width="4.0" height="18" rx="4" fill="#c4744b"/><rect x="588.9" y="74" width="4.0" height="18" rx="4" fill="#6f9bc4"/><rect x="594.9" y="74" width="4.0" height="18" rx="4" fill="#8f998a"/></g>
+    <g class="lang-bar"><rect x="30.0" y="74" width="516.7" height="18" rx="4" fill="#d96b43"/><rect x="548.7" y="74" width="15.1" height="18" rx="4" fill="#d9b53b"/><rect x="565.8" y="74" width="15.1" height="18" rx="4" fill="#3178c6"/><rect x="582.9" y="74" width="4.0" height="18" rx="4" fill="#c4744b"/><rect x="588.9" y="74" width="4.0" height="18" rx="4" fill="#6f9bc4"/><rect x="594.9" y="74" width="4.0" height="18" rx="4" fill="#8f998a"/></g>
     
         <g>
           <circle cx="38" cy="118" r="5.5" fill="#d96b43"/>
           <text x="54" y="122" font-family="'Nunito', 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#3f4b37">HTML</text>
           <rect x="180" y="112" width="355" height="10" rx="5" fill="#e7dcbf"/>
-          <rect class="lang-bar" x="180" y="112" width="326.6" height="10" rx="5" fill="#d96b43" style="animation-delay:0.00s"/>
-          <text x="600" y="122" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="13.5" font-weight="700" fill="#5c6852">92%</text>
+          <rect class="lang-bar" x="180" y="112" width="323.1" height="10" rx="5" fill="#d96b43" style="animation-delay:0.00s"/>
+          <text x="600" y="122" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="13.5" font-weight="700" fill="#5c6852">91%</text>
         </g>
       
         <g>
@@ -52,8 +52,8 @@
           <circle cx="38" cy="172" r="5.5" fill="#3178c6"/>
           <text x="54" y="176" font-family="'Nunito', 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#3f4b37">TypeScript</text>
           <rect x="180" y="166" width="355" height="10" rx="5" fill="#e7dcbf"/>
-          <rect class="lang-bar" x="180" y="166" width="8.0" height="10" rx="5" fill="#3178c6" style="animation-delay:0.20s"/>
-          <text x="600" y="176" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="13.5" font-weight="700" fill="#5c6852">2%</text>
+          <rect class="lang-bar" x="180" y="166" width="10.7" height="10" rx="5" fill="#3178c6" style="animation-delay:0.20s"/>
+          <text x="600" y="176" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="13.5" font-weight="700" fill="#5c6852">3%</text>
         </g>
       
         <g>
